@@ -12,7 +12,7 @@ If the outcome is satisfactory you can set the point density via the third widge
 ![image](https://github.com/frodo4fingers/gimod/blob/dev/screenshots/00_2polygonDens.png)
 
 
-The information in the statusbar points out how many polygons were found by the algorithm [OpenCV](http://opencv.org/downloads.html) provides. The fourth widget holds the tool to show more of the found polygons.
+The information in the statusbar on the bottom left points out how many polygons were found by the algorithm [OpenCV](http://opencv.org/downloads.html) provides. The fourth widget holds the tool to show more of the found polygons.
 ![image](https://github.com/frodo4fingers/gimod/blob/dev/screenshots/00_3polygonDens.png)
 
 
