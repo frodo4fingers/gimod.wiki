@@ -1,7 +1,7 @@
 Welcome to the GIMod wiki! Here the whole GUI will be explained and guided through thoroughly (I hope!)
 
 ## starting with a sketch you made
-since model creation might be time intensive by hand you can set your chosen image as background and draw the paint polygons at least thats the aim for now - does not work as desired...
+since model creation might be time intensive by hand you can set your chosen image as background and draw the paint polygons. At least thats the goal for now - does not work as desired... yet.
 ![image](https://github.com/frodo4fingers/gimod/blob/dev/screenshots/00_0background.png)
 
 What works quite fine is the recognition of certain contrasts of the given image. You load it and set the lower and upper threshold via the first two spin boxes.
