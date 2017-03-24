@@ -26,3 +26,4 @@ In GIMLi every polygon or region gets a marker which later specifies where an at
 
 For all polys a dot will be plotted but only for arbitrary shaped polygons moving the marker position makes sense. After shifting the marker dots you accept the changes with clicking the the button again.
 ![image](https://github.com/frodo4fingers/gimod/blob/dev/screenshots/00_6poly.png)
+Yes, it's upside down... for now.
