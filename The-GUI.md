@@ -29,3 +29,4 @@ Below the treeView/tabs are a few more functions. The arrows to the left and rig
 
 # Statusbar
 On the bottom of the GUI is the Statusbar. It should only show valuable information to everything made and created. If something is wrong, it will also be shown there. The full potential hasn't yet been used...
+![image](https://github.com/frodo4fingers/gimod/blob/dev/screenshots/01_toolbar.png)
