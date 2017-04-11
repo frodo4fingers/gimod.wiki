@@ -20,8 +20,7 @@ If all that is selected you hit the play button and the structure will be conver
 ![image](https://github.com/frodo4fingers/gimod/blob/dev/screenshots/00_4poly.png)
 
 
-In GIMLi every polygon or region gets a marker which later specifies where an attribute or parameter belongs. You might see the problem within the x-wings regions or can imagine a shape, where the center may lay out of the polygon itself. So in order not to lose a marker you can check the marker positions with 
- [[https://github.com/frodo4fingers/gimod/blob/master/material/marker_check.svg|alt=play]]. That option will plot a dot for every polygon in the figure and they're movable.
+In GIMLi every polygon or region gets a marker which later specifies where an attribute or parameter belongs. You might see the problem within the x-wings regions or can imagine a shape, where the center may lay out of the polygon itself. So in order not to lose a marker you can check the marker positions with <img src="https://github.com/frodo4fingers/gimod/blob/master/material/marker_check.svg" width="100%">. That option will plot a dot for every polygon in the figure and they're movable.
 ![image](https://github.com/frodo4fingers/gimod/blob/dev/screenshots/00_5bpoly.png)
 
 
