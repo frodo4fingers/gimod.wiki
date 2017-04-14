@@ -1,1 +1,1 @@
-Welcome to the gimod wiki!
+Please have a look at http://gimod.readthedocs.io/en/latest/
